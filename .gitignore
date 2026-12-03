@@ -1,0 +1,11 @@
+# Data is downloaded by the notebook and not redistributed (Yahoo Finance terms)
+reit_prices.csv
+*.csv
+
+# Generated outputs (weights, scores)
+outputs/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
