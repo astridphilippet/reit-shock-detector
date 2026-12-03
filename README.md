@@ -1,6 +1,4 @@
-# Detecting Shocks in Real Estate Markets with Autoencoders
-
-Course project for MGSC 673 (Deep Learning), McGill University, Fall 2026.
+# Detecting Shocks in Real Estate Markets with Autoencoders - Deep Learning Project
 
 An autoencoder learns what a *normal* trading day looks like across 13 US REITs in seven property types (office, retail, residential, industrial, data centres, healthcare, self-storage). Days it cannot reconstruct well get a high **shock score**. Unlike a rule that flags large daily drops, the score also reacts when property types stop moving together the way they usually do.
 
